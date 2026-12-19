@@ -1,0 +1,5 @@
+-r requirements.txt
+torch>=2.2,<3
+transformers>=4.46,<4.58
+peft>=0.13,<0.18
+pytest>=8,<10

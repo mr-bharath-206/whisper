@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+models/
+outputs/
+data/
+*.wav
+*.mp3
+.voice-browser/
+.chrome-assistant-profile/
+.env
+*.dpapi
+gemini-key*

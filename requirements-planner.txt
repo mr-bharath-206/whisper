@@ -1,0 +1,5 @@
+-r requirements-voice.txt
+torch==2.7.1
+transformers>=4.51,<4.58
+huggingface-hub>=0.30,<1
+lm-format-enforcer>=0.10,<1
